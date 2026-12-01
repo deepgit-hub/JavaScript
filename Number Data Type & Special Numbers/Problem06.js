@@ -8,7 +8,7 @@
 // 4. Print every result and its typeof.
 // 5. Add comments explaining why each special result occurs.
 
- 
+  
 let a = NaN+NaN 
 let b = Infinity*12
 let c = NaN - NaN
