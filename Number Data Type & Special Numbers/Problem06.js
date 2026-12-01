@@ -1,6 +1,6 @@
 // Question 06 — Challenge:
 //
-// Create a small mathematical experiment.
+// Create a small mathematical experiment. 
 //
 // 1. Create at least 8 different mathematical expressions.
 // 2. Include normal numbers, NaN, Infinity, and -Infinity.
